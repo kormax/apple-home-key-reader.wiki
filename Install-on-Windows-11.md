@@ -15,6 +15,7 @@
 
 `> Execute command: pip install virtualenv`
 
+`> Source: https://mothergeo-py.readthedocs.io/en/latest/development/how-to/venv-win.html`
 
 # Step 3: Install home key reader
 
