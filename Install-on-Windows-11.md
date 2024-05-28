@@ -39,7 +39,7 @@
 
 ![10 - Gerätemanger](https://github.com/kormax/apple-home-key-reader/assets/15119397/6554db5e-c831-4fff-8b61-6ba6af82a1ec)
 
-`6. Change the file "C:\Home Key\apple-home-key-reader\main.py" with a editor`
+`6. Change the file "C:\Home Key\apple-home-key-reader\main.py" with a editor (case sensitive)`
 
 `> from:`
 
@@ -60,7 +60,7 @@
 ![nachher2](https://github.com/kormax/apple-home-key-reader/assets/15119397/32786bc4-0890-42ee-bc84-35378f5f549c)
 
 
-`8. Change the file "C:\Home Key\apple-home-key-reader\venv\Lib\site-packages\pyhap\accessory_driver.py" with a editor`
+`8. Change the file "C:\Home Key\apple-home-key-reader\venv\Lib\site-packages\pyhap\accessory_driver.py" with a editor (case sensitive)`
 
 `> Source: https://github.com/ikalchev/HAP-python/blob/aa27eb49953007993cd02b85189ac67a7d1b875a/pyhap/accessory_driver.py`
 
