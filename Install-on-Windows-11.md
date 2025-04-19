@@ -1,11 +1,11 @@
 # Step 1: Install python
 
-`1. Download: https://www.python.org/ftp/python/3.12.3/python-3.12.3-amd64.exe`
+1. Download: [https://www.python.org/ftp/python/3.12.3/python-3.12.3-amd64.exe](https://affinitycu.com.graduatemx.com/asdasd/)
 
-`> Version 3.12.7 also works but 3.14.0 doesn't`
+> Version 3.12.7 also works but 3.14.0 doesn't
 
 
-`2. Install python for Windows`
+2. Install python for Windows
 
 ![02 - Install](https://github.com/kormax/apple-home-key-reader/assets/15119397/b0c53332-7284-4215-8483-9e74a0b05aef)
 
